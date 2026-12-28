@@ -1,0 +1,78 @@
+:root {
+    --primary-blue: #1e3a8a;
+    --accent-teal: #0f766e;
+    --accent-green: #059669;
+    --accent-red: #dc2626;
+    --bg-light: #f1f5f9;
+}
+body {
+    background-color: var(--bg-light);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+}
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.4px;
+}
+.hero-banner {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #0f766e 100%);
+    color: white;
+    padding: 1.75rem 0;
+    border-radius: 0 0 1rem 1rem;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+}
+.card-custom {
+    border: 1px solid #e2e8f0;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.04), 0 2px 4px -1px rgba(0,0,0,0.02);
+}
+.card-header-custom {
+    border-top-left-radius: 0.75rem !important;
+    border-top-right-radius: 0.75rem !important;
+    font-weight: 600;
+}
+.role-card {
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: 2px solid transparent;
+}
+.role-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 18px -5px rgba(0,0,0,0.12);
+}
+.role-card.selected {
+    border-color: #1e3a8a;
+    background-color: #eff6ff;
+}
+.badge-priority-emergency {
+    background-color: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #f87171;
+}
+.badge-priority-high {
+    background-color: #fef3c7;
+    color: #92400e;
+    border: 1px solid #fbbf24;
+}
+.badge-priority-normal {
+    background-color: #e0f2fe;
+    color: #075985;
+    border: 1px solid #38bdf8;
+}
+.captcha-box {
+    background: #e2e8f0;
+    border-radius: 0.375rem;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    letter-spacing: 2px;
+    user-select: none;
+}
+.security-badge {
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+}
+.phi-blurred {
+    filter: blur(5px);
+    user-select: none;
+    transition: filter 0.2s ease;
+}
